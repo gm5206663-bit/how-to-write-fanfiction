@@ -7,13 +7,13 @@
 **A production system for long-form fan fiction that stays true to its source — for hundreds of thousands of words.**
 
 <p align="center">
-  <a href="https://github.com/gm5206663-bit/how-to-write-fanfiction/releases"><img src="https://img.shields.io/badge/guide%20edition-v3.0-brightgreen?style=flat-square" alt="Guide v3.0"></a>
+  <a href="https://github.com/gm5206663-bit/how-to-write-fanfiction/releases"><img src="https://img.shields.io/badge/guide%20edition-v3.3-brightgreen?style=flat-square" alt="Guide v3.3"></a>
   <a href="https://github.com/gm5206663-bit/how-to-write-fanfiction/discussions"><img src="https://img.shields.io/badge/discussions-open-9cf?style=flat-square&logo=github" alt="Discussions"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT"></a>
   <a href="https://github.com/gm5206663-bit/how-to-write-fanfiction/actions/workflows/verify.yml"><img src="https://github.com/gm5206663-bit/how-to-write-fanfiction/actions/workflows/verify.yml/badge.svg" alt="verify"></a>
 </p>
 
-> **Guide edition v3.0 · Law revision v5.4 · rebuilt 2026-10-13.** The two version axes are explained in [`VERSION_OF_RECORD.md`](VERSION_OF_RECORD.md) — where they disagree with any heading, that file wins.
+> **Guide edition v3.3 · Law revision v5.7.** Current versions follow the table in `VERSION_OF_RECORD.md`; earlier rebuild and measurement records below remain dated history. The two version axes are explained in [`VERSION_OF_RECORD.md`](VERSION_OF_RECORD.md) — where they disagree with any heading, that file wins.
 
 ---
 

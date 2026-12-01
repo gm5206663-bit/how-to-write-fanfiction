@@ -28,13 +28,13 @@ guide axis. The chain ran v5.0 → v5.1 (evolution chain, no terminal) → v5.2
 (different name per grade) → v5.4 (footwork fusion) → v5.5 (N-series, register measured off the source)
 → v5.6 (X-series, manga versus anime) → v5.7 (Y-series, working from a checked source). There is no v5.3 on record.
 
-### Superseded tags found in the tree
+### Historical tag inventory — measured 2026-09-30
 
 | Tag | Occurrences | Status |
 |---|---|---|
 | `v5.1` | 171 | Superseded by v5.2 then v5.4. Content is still correct; only the tag is old. |
-| `v2.1` | 86 | **Current** on the guide axis. |
-| `v5.4` | 39 | **Current** on the law axis. |
+| `v2.1` | 86 | Current on the guide axis **at that historical checkpoint**, not the current table above. |
+| `v5.4` | 39 | Current on the law axis **at that historical checkpoint**, not the current table above. |
 | `v5.2` | 19 | Superseded by v5.4. |
 | `v5.0` | 16 | Superseded. Still correct as a historical label for the perfect rebuild. |
 | `v0.7.0` | 15 | Not this repo — Grey Wolf's own serial version. Leave alone. |
@@ -45,11 +45,13 @@ The zip `how-to-write-fanfiction-v2.5-footwork-fusion-clean.zip` carries a
 law revision. Left as-is; do not cite it as a version.
 
 **No heading was mass-rewritten.** Retagging 171 occurrences of `v5.1` would
-bury every real diff under cosmetic churn. The rule going forward: new content
+bury every real diff under cosmetic churn. The rule at that historical checkpoint was: new content
 cites **law revision v5.4**; existing content is left until it is touched for a
 real reason, and retagged then.
 
 ---
+
+Current citations use the version table at the top of this file. Historical inventories and amendment receipts below are preserved; they are not a freshly measured current total.
 
 ## The law inventory, measured 2026-09-30
 
@@ -170,7 +172,7 @@ programmatically, not by reading the title and believing it.*
 
 **Ordered by the author:** *"A work on how to write fan fiction, repo, very deeply and seriously."* The pass touched every file for a real reason — which is exactly the retag condition this file was waiting for. The full record is [`DEEP-PASS-2026-10-13.md`](DEEP-PASS-2026-10-13.md); this section updates the version system itself.
 
-**The axes now:** **Guide edition v3.0 · Law revision v5.4.** The guide axis moved because the guide changed (every doc rebuilt for readability; the front door rebuilt; duplicated blocks removed). The law axis did **not** move — no law was added, struck, or renamed; the inventory re-verified at **31 entries of record** (F0–F26 with F1/F21 reserved, P12, seven structural).
+**The axes at this 2026-10-13 checkpoint:** **Guide edition v3.0 · Law revision v5.4.** The guide axis moved because the guide changed (every doc rebuilt for readability; the front door rebuilt; duplicated blocks removed). The law axis did **not** move — no law was added, struck, or renamed; the inventory re-verified at **31 entries of record** (F0–F26 with F1/F21 reserved, P12, seven structural).
 
 **Open item 1 is settled in practice.** *"Which version axis wins in headings?"* — neither, as proposed: every doc now carries exactly one metadata line (`Guide vX · Law revision vY`) and the H1 headings no longer carry tag chains at all. If the author would rather collapse to one number, say so and the one-line retags are trivial.
 
